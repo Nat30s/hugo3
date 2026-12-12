@@ -36,7 +36,7 @@ enableRobotsTXT = true                # the theme supplies robots.txt with a Sit
 # ---- Home page ------------------------------------------------------
 # Choose one of three home page styles. The post pages, Library and the rest of the site are the same for all.
 [params.home]
-  style = 1                           # 1 = Home 1 | 2 = Home 2 | 3 = Home 3  (any other value uses Home 1)
+  style = 3                           # 1 = Home 1 | 2 = Home 2 | 3 = Home 3  (any other value uses Home 1)
   # latestCount = 10                  # posts in the Latest list. Leave out to use each style's own default:
                                       #       Home 1 = 6, Home 2 = 10, Home 3 = 10
   #
